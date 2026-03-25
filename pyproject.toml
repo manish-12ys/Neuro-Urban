@@ -1,0 +1,57 @@
+[project]
+name = "neurourban"
+version = "0.1.0"
+description = "AI-powered city planning and simulation platform"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "torchvision",
+    "scikit-learn",
+    "numpy",
+    "pandas",
+    "transformers",
+    "huggingface-hub",
+    "opencv-python",
+    "pillow",
+    "folium",
+    "geopandas",
+    "osmnx",
+    "rasterio",
+    "shapely",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "streamlit",
+    "streamlit-folium",
+    "requests",
+    "beautifulsoup4",
+    "selenium",
+    "aiohttp",
+    "wbdata",
+    "overpy",
+    "openweathermap",
+    "python-dotenv",
+    "gym",
+    "stable-baselines3",
+    "simpy",
+    "tqdm",
+    "pyyaml",
+    "click",
+    "rich",
+    "joblib",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "black",
+    "flake8",
+    "jupyter",
+]
+gpu = [
+    "cupy-cuda11x",
+]
+
+[tool.uv]
+package = false
